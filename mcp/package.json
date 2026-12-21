@@ -10,7 +10,7 @@
     "test": "node --import tsx --test *.test.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.6.0",
     "sharp": "0.34.1",
     "zod": "^4.0.0"
   },
