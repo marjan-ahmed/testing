@@ -10,7 +10,7 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Read site URL from proofolio.config.json
         run: echo "SITE_URL=$(node -p "require('./proofolio.config.json').siteUrl")" >> "$GITHUB_ENV"
       - uses: actions/setup-node@v4
