@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+preview/
+.env*
+!.env.example
+public/optimized/
+src/data/media-manifest.json
+offline-preview/
+
+/public/sculptures/
+viewport-report/
+
+# Test run output
+*-TEST-REPORT.json
+TEST-REPORT.json

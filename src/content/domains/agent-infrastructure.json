@@ -1,0 +1,11 @@
+{
+  "slug": "agent-infrastructure",
+  "title": "MCP & Agent Infrastructure",
+  "description": "Authentication, tenant boundaries, tool orchestration and reliable deployments.",
+  "order": 1,
+  "icon": "network",
+  "seo": {
+    "title": "MCP & Agent Infrastructure",
+    "description": "Authentication, tenant boundaries, tool orchestration and reliable deployments."
+  }
+}

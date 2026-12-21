@@ -1,0 +1,59 @@
+{
+  "name": "eng-marjan",
+  "version": "0.1.0",
+  "description": "Engineering portfolio for an agentic AI and full-stack engineer: a static Astro site with a CMS-editable content model and a review-only portfolio MCP server.",
+  "license": "MIT",
+  "author": "Muhammad Marjan Ahmed",
+  "homepage": "https://marjan-ahmed.github.io/eng-marjan/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marjan-ahmed/eng-marjan.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marjan-ahmed/eng-marjan/issues"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "prebuild": "node scripts/validate.mjs && node scripts/media.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/sync-config.mjs --check && node scripts/validate.mjs",
+    "preview:static": "node scripts/static-preview.mjs",
+    "predev": "node scripts/validate.mjs && node scripts/media.mjs",
+    "test:media": "node scripts/test-media.mjs",
+    "test:content": "node scripts/test-content.mjs",
+    "test": "npm run check && npm run test:media && npm run test:content && npm run test:linkedin && npm run test:mcp && npm run test:doctor",
+    "test:linkedin": "node scripts/test-linkedin.mjs",
+    "mcp": "tsx mcp/server.ts",
+    "test:mcp": "node --import tsx --test mcp/*.test.ts && node scripts/test-mcp-smoke.mjs",
+    "config:sync": "node scripts/sync-config.mjs",
+    "init": "node scripts/init.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "test:init": "node scripts/test-init.mjs",
+    "mcp:setup": "node scripts/mcp-setup.mjs",
+    "test:doctor": "node --import tsx scripts/test-doctor.mjs",
+    "demo": "node scripts/build-demo.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "astro": "^5.16.0",
+    "sharp": "0.34.1",
+    "zod": "^4.0.0"
+  },
+  "overrides": {
+    "rollup": "4.70.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

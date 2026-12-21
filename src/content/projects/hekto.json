@@ -1,0 +1,48 @@
+{
+  "slug": "hekto",
+  "title": "Hekto Marketplace",
+  "domain": "full-stack",
+  "order": 50,
+  "status": "Hackathon build",
+  "summary": "An e-commerce implementation combining CMS-managed product content, shopping state and shipping integrations.",
+  "stack": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Sanity",
+    "Redux Toolkit",
+    "Clerk",
+    "ShipEngine"
+  ],
+  "source": "https://github.com/marjan-ahmed/Marketplace_Technical_Foundation-Hekto",
+  "live": "https://hekto-store.vercel.app",
+  "liveLabel": "Open storefront",
+  "limitations": [
+    "Checkout demonstrates sample package data for shipping rates. Live payments and commercial fulfilment are outside the demonstrated scope."
+  ],
+  "evidence": [
+    {
+      "label": "Checkout source",
+      "url": "https://github.com/marjan-ahmed/Marketplace_Technical_Foundation-Hekto/blob/main/src/app/checkout/page.tsx"
+    },
+    {
+      "label": "CMS schemas",
+      "url": "https://github.com/marjan-ahmed/Marketplace_Technical_Foundation-Hekto/tree/main/src/sanity"
+    }
+  ],
+  "metrics": [],
+  "featured": false,
+  "draft": true,
+  "cover": "",
+  "blocks": [],
+  "seo": {
+    "title": "Hekto Marketplace",
+    "description": "An e-commerce implementation combining CMS-managed product content, shopping state and shipping integrations."
+  },
+  "coverAlt": "",
+  "morph": "folded-carton",
+  "icon": "parcel",
+  "color": "#E3A179",
+  "proofLine": "Six days of documented planning, architecture, testing and deployment; Sanity schemas and checkout code.",
+  "description": "An e-commerce storefront built to a design spec under hackathon time, from CMS-managed products to cart, checkout and shipment tracking."
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "ai-employee-vault",
+  "title": "AI Employee Vault",
+  "domain": "agent-infrastructure",
+  "order": 40,
+  "draft": false,
+  "featured": false,
+  "status": "Working system · local-first",
+  "description": "A local-first AI assistant that turns incoming events into organized tasks in Obsidian. Claude Code plans work; approval gates keep sensitive outbound actions under human control. Built for the Personal AI Employee Hackathon 0 (Silver tier).",
+  "summary": "Local-first agent orchestration with an Obsidian task queue, Python watchers, email MCP and human approval.",
+  "proofLine": "Four watchers, four Gmail MCP tools and a human approval pipeline documented in the Silver-tier implementation.",
+  "stack": [
+    "Python",
+    "Claude Code",
+    "Obsidian",
+    "MCP",
+    "Playwright",
+    "uv",
+    "Gmail API"
+  ],
+  "source": "https://github.com/marjan-ahmed/AI_Employee_Vault",
+  "live": "",
+  "liveLabel": "",
+  "limitations": [
+    "Runs locally; no hosted deployment. Gold and Platinum tiers remain roadmap work."
+  ],
+  "metrics": [],
+  "evidence": [
+    {
+      "label": "README",
+      "url": "https://github.com/marjan-ahmed/AI_Employee_Vault#readme"
+    },
+    {
+      "label": "Architecture",
+      "url": "https://github.com/marjan-ahmed/AI_Employee_Vault/blob/main/docs/ARCHITECTURE.md"
+    },
+    {
+      "label": "Python dependencies",
+      "url": "https://github.com/marjan-ahmed/AI_Employee_Vault/blob/main/scripts/pyproject.toml"
+    }
+  ],
+  "cover": "",
+  "coverAlt": "",
+  "blocks": [],
+  "seo": {
+    "title": "AI Employee Vault",
+    "description": "Local-first Claude Code and Obsidian agent orchestration with Python watchers, Gmail MCP, audit logs and human approvals."
+  }
+}

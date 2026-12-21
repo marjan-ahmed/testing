@@ -1,0 +1,82 @@
+{
+  "slug": "stockroom-mcp",
+  "title": "Stockroom MCP",
+  "domain": "agent-infrastructure",
+  "order": 10,
+  "status": "Deployed · step 20 implementation",
+  "summary": "An authenticated, multi-tenant sales assistant with MCP tools, interactive widgets and controlled business operations.",
+  "stack": [
+    "TypeScript",
+    "Cloudflare Workers",
+    "Better Auth",
+    "PostgreSQL",
+    "MCP",
+    "Neon"
+  ],
+  "source": "https://github.com/marjan-ahmed/learn-mcp/tree/main/step-20-billing-and-distribution",
+  "live": "",
+  "liveLabel": "",
+  "limitations": [
+    "Cross-client behaviour is uneven: Claude 17/20 and ChatGPT 11–12/20 on the same 20-prompt suite. The case study lists every failure.",
+    "Usage limits and billing run in test mode, directory approval is pending, and the MCP endpoint requires authentication."
+  ],
+  "evidence": [
+    {
+      "label": "Step 18 release notes",
+      "url": "https://github.com/marjan-ahmed/learn-mcp/blob/main/step-18-deploy-and-test/NOTES.md"
+    },
+    {
+      "label": "Successful step 18 CI",
+      "url": "https://github.com/marjan-ahmed/learn-mcp/actions/runs/49149788126"
+    },
+    {
+      "label": "Step 19 dashboard evals",
+      "url": "https://github.com/marjan-ahmed/learn-mcp/blob/main/step-19-generative-ui-dashboard/NOTES.md"
+    },
+    {
+      "label": "Step 19 full eval tables",
+      "url": "https://github.com/marjan-ahmed/learn-mcp/blob/main/step-19-generative-ui-dashboard/EVAL-RESULTS.md"
+    },
+    {
+      "label": "Step 20 implementation",
+      "url": "https://github.com/marjan-ahmed/learn-mcp/blob/main/step-20-billing-and-distribution/NOTES.md"
+    },
+    {
+      "label": "Tenant layer",
+      "url": "https://github.com/marjan-ahmed/learn-mcp/blob/main/step-18-deploy-and-test/src/db/tenant.ts"
+    }
+  ],
+  "metrics": [
+    {
+      "value": "500+",
+      "label": "Passing tests",
+      "note": "Step 18 CI · 14 Dec 2026"
+    },
+    {
+      "value": "17/20",
+      "label": "Claude clean passes",
+      "note": "Step 19 · one full run · 1 partial, 1 fail"
+    },
+    {
+      "value": "11–12/20",
+      "label": "ChatGPT clean passes",
+      "note": "Step 19 · two full runs · 7 failures each"
+    }
+  ],
+  "featured": true,
+  "highlight": true,
+  "draft": false,
+  "cover": "",
+  "blocks": [],
+  "seo": {
+    "title": "Stockroom MCP",
+    "description": "An authenticated, multi-tenant sales assistant with MCP tools, interactive widgets and controlled business operations."
+  },
+  "coverAlt": "",
+  "morph": "gate",
+  "icon": "gateway",
+  "color": "#C5591A",
+  "proofLine": "500+ passing tests in step 18 release CI. Step 19 dashboard evals on a 20-prompt suite: Claude 17 clean passes in one run; ChatGPT 12 and then 11 in two runs, with 7 failures each time.",
+  "description": "A multi-tenant sales and inventory assistant that lets AI clients query business data, display dashboards and make confirmed changes without crossing company boundaries. Built step by step through the Panaversity CCDV-F MCP bootcamp; the source link opens the latest step.",
+  "caseStudy": "stockroom-mcp-evals-and-architecture"
+}

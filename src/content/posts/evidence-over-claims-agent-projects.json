@@ -1,0 +1,21 @@
+{
+  "title": "Evidence Over Claims: What My Agent Projects Actually Show",
+  "slug": "evidence-over-claims-agent-projects",
+  "publishedAt": "2026-12-20T20:02:30.721Z",
+  "draft": false,
+  "excerpt": "Stockroom MCP, AI Employee Vault, USTAZ and four smaller builds, with the eval results, failures and limits listed next to each one.",
+  "body": "Most AI portfolios read like launch posts. I wanted mine to read more like a lab notebook, so each project below comes with what it does, where the code lives, and where it still breaks.\n\nStart with the one I trust least. Stockroom MCP is a multi-tenant sales assistant. AI clients can query business data, open dashboards and make changes, but only after a confirmation step. The hard part was never the tool calls. It was keeping one company's rows out of another company's session. Tenant context gets set inside each database transaction, and Postgres row-level security does the enforcing. I'll keep distrusting that layer until someone has tried to break it on purpose.\n\nThe evals are the part I'd show a skeptic first. On a 20-prompt suite, Claude produced 17 clean passes on its first run. ChatGPT produced 12, with 7 failures and one prompt that never ran. That gap is uncomfortable. It also drove the lookup, report and dashboard changes that followed, which is more useful than a clean score would have been.\n\nAI Employee Vault takes the opposite approach to trust. It runs local-first. Four watchers drop tasks into an Obsidian vault, Claude Code works through the queue, and sensitive outbound actions wait for a human approval before they reach the Gmail MCP tools. Nothing is hosted. The Gold and Platinum tiers are still roadmap work, and I'm not going to dress that up.\n\nThe smaller projects follow the same pattern.\n\n- Humanoid Textbook: a Docusaurus book with a separate FastAPI retrieval service on Qdrant and its own auth service. The book reads fine without the assistant, which was the point, and it carries Urdu and Roman Urdu text too.\n- Flame Freefall: a source-linked explorer for NASA microgravity records. Filtering works without any generated answer. It's a research prototype, and I haven't run a scientific accuracy benchmark, so I don't claim one.\n- Hekto Marketplace: a hackathon storefront built to a design spec in six days. Checkout uses sample package data for shipping rates, and live payments sit outside what it demonstrates.\n- USTAZ: a home-services marketplace for Karachi, with web, Expo mobile and a shared Supabase backend. PostGIS supports the proximity matching. The public site is still a landing page, and provider onboarding is next.\n\nTwo things I'd keep from all of this. Write the failure mode down before you write the feature. And pick the smallest architecture that solves the problem, then explain what it costs. Both sound obvious until you skip them once.\n\nStep 20 adds usage limits and billing, still in test mode, and directory approval hasn't come through yet.",
+  "tags": [
+    "AI agents",
+    "MCP",
+    "Claude Code",
+    "Full-stack",
+    "Engineering",
+    "Open source"
+  ],
+  "source": "manual",
+  "publishToLinkedIn": true,
+  "linkedinCaption": "Most AI portfolios read like launch posts. I wrote mine more like a lab notebook: what each project does, where the code lives, and where it still breaks.\n\nThe clearest example is Stockroom MCP's evaluation. On a 20-prompt suite, Claude produced 17 clean passes on its first run and ChatGPT produced 12, with 7 failures and one prompt that never ran. That gap drove lookup, report and dashboard changes rather than a clean score.\n\nThe write-up also covers AI Employee Vault, Humanoid Textbook, Flame Freefall, Hekto Marketplace and USTAZ, with the limitations stated for each.\n\n#AIAgents #MCP #ClaudeCode #SoftwareEngineering",
+  "cover": "/uploads/ai-evidence-over-claims-agent-projects.svg",
+  "coverAlt": "Branded graphic in the eng.marjan orange palette with the headline Evidence over claims and a subtitle about agent project evals, failures and limits."
+}

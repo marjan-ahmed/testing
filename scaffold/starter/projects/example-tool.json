@@ -1,0 +1,31 @@
+{
+  "slug": "example-tool",
+  "title": "Example tool",
+  "domain": "tools",
+  "order": 20,
+  "status": "Replace me",
+  "description": "A second sample, shown under More work because it isn't featured. Delete it or replace it with a real project.",
+  "proofLine": "",
+  "stack": ["Node.js"],
+  "source": "https://github.com/{{github}}",
+  "live": "",
+  "liveLabel": "",
+  "limitations": [],
+  "evidence": [
+    {
+      "label": "Source code",
+      "url": "https://github.com/{{github}}"
+    }
+  ],
+  "metrics": [],
+  "featured": false,
+  "highlight": false,
+  "draft": false,
+  "cover": "",
+  "coverAlt": "",
+  "blocks": [],
+  "seo": {
+    "title": "Example tool",
+    "description": "A sample tool in a new Proofolio portfolio."
+  }
+}

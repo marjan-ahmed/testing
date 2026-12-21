@@ -1,0 +1,22 @@
+name: Content correction
+description: A wrong number, broken link or out-of-date claim on the site
+labels: [documentation]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where on the site
+      description: Page URL or project name.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source for the correction
+      description: A link or file that shows the right answer.

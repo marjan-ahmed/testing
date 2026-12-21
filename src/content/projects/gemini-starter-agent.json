@@ -1,0 +1,41 @@
+{
+  "title": "OpenAI-compatible agent scaffolder",
+  "slug": "gemini-starter-agent",
+  "domain": "developer-tools",
+  "order": 80,
+  "draft": false,
+  "featured": false,
+  "status": "Published on PyPI",
+  "summary": "A Python CLI package for scaffolding agent projects with configurable model providers.",
+  "stack": [
+    "Python",
+    "uv",
+    "OpenAI Agents SDK"
+  ],
+  "source": "https://github.com/marjan-ahmed/gemini-starter-agent",
+  "live": "https://pypi.org/project/gemini-starter-agent/",
+  "liveLabel": "View on PyPI",
+  "limitations": [
+    "Published package; no adoption or download metrics are claimed."
+  ],
+  "evidence": [
+    {
+      "label": "PyPI listing",
+      "url": "https://pypi.org/project/gemini-starter-agent/"
+    },
+    {
+      "label": "Repository",
+      "url": "https://github.com/marjan-ahmed/gemini-starter-agent"
+    }
+  ],
+  "seo": {
+    "title": "OpenAI-compatible agent scaffolder (gemini-starter-agent)",
+    "description": "A Python CLI on PyPI that scaffolds OpenAI Agents SDK projects for Gemini, Groq or xAI.",
+    "noindex": false
+  },
+  "morph": "capsule-seed",
+  "icon": "seed",
+  "color": "#A84B1B",
+  "proofLine": "Published Python CLI package that generates a UV-managed agent project with provider settings and a starter template.",
+  "description": "A Python CLI, published on PyPI as gemini-starter-agent, that scaffolds agent projects with the OpenAI Agents SDK and a choice of Gemini, Groq or xAI. Install with pip install gemini-starter-agent."
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "humanoid-textbook",
+  "title": "Humanoid Textbook",
+  "domain": "applied-ai",
+  "order": 20,
+  "status": "Live textbook",
+  "summary": "An AI-native textbook combining structured educational content with retrieval-assisted explanations.",
+  "stack": [
+    "Docusaurus",
+    "React",
+    "TypeScript",
+    "FastAPI",
+    "Qdrant",
+    "OpenAI Agents SDK",
+    "Better Auth"
+  ],
+  "source": "https://github.com/marjan-ahmed/humanoid-textbook",
+  "live": "https://marjan-ahmed.github.io/humanoid-textbook/",
+  "liveLabel": "Open textbook",
+  "limitations": [
+    "The public textbook can be read without the assistant. Authenticated retrieval is outside the public textbook demo."
+  ],
+  "evidence": [
+    {
+      "label": "Backend source",
+      "url": "https://github.com/marjan-ahmed/humanoid-textbook/tree/main/backend"
+    },
+    {
+      "label": "Source repository",
+      "url": "https://github.com/marjan-ahmed/humanoid-textbook"
+    }
+  ],
+  "metrics": [],
+  "featured": true,
+  "draft": false,
+  "cover": "/uploads/humanoid-textbook-home.png",
+  "blocks": [],
+  "seo": {
+    "title": "Humanoid Textbook",
+    "description": "An AI-native textbook combining structured educational content with retrieval-assisted explanations."
+  },
+  "coverAlt": "Humanoid Textbook home page: a dark technical field-manual layout with a robot diagram, a 13-week course path, 7 robotics modules and a capstone.",
+  "morph": "open-fold",
+  "icon": "page",
+  "color": "#D97B45",
+  "proofLine": "Public textbook with a separate FastAPI retrieval backend and authentication service.",
+  "description": "An interactive textbook about physical AI and humanoid robotics. A Docusaurus course is paired with a separate retrieval backend for grounded explanations, including Urdu and Roman Urdu content."
+}

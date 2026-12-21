@@ -1,0 +1,43 @@
+{
+  "slug": "flame-freefall",
+  "title": "Flame Freefall",
+  "domain": "applied-ai",
+  "order": 30,
+  "status": "Research prototype",
+  "summary": "A source-linked research record explorer emphasizing provenance, deterministic navigation and retrieval-assisted reading.",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "Python",
+    "FastAPI",
+    "ChatKit",
+    "pgvector"
+  ],
+  "source": "https://github.com/marjan-ahmed/flame-freefall",
+  "live": "https://marjan-ahmed.github.io/flame-freefall/",
+  "liveLabel": "Open evidence explorer",
+  "limitations": [
+    "Research prototype; no scientific accuracy benchmark is claimed."
+  ],
+  "evidence": [
+    {
+      "label": "Repository",
+      "url": "https://github.com/marjan-ahmed/flame-freefall"
+    }
+  ],
+  "metrics": [],
+  "featured": true,
+  "draft": false,
+  "cover": "/uploads/flame-freefall-dashboard.png",
+  "blocks": [],
+  "seo": {
+    "title": "Flame Freefall",
+    "description": "A source-linked research record explorer emphasizing provenance, deterministic navigation and retrieval-assisted reading."
+  },
+  "coverAlt": "Flame Freefall dashboard: a search box and filters over 19 NASA microgravity combustion investigations, with BASS, BASS-II and SAFFIRE records listed.",
+  "morph": "flare-drop",
+  "icon": "orbit",
+  "color": "#873B16",
+  "proofLine": "Source-linked scientific research explorer with deterministic filtering and retrieval-assisted reading.",
+  "description": "A searchable explorer for source-linked NASA microgravity research records, with deterministic navigation, reproducible exports and optional retrieval assistance."
+}

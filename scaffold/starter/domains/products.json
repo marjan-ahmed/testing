@@ -1,0 +1,11 @@
+{
+  "slug": "products",
+  "title": "Products",
+  "description": "Things people can use: apps, sites and services.",
+  "order": 1,
+  "icon": "layers",
+  "seo": {
+    "title": "Products",
+    "description": "Apps, sites and services with source code and evidence."
+  }
+}

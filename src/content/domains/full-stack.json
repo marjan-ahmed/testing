@@ -1,0 +1,11 @@
+{
+  "slug": "full-stack",
+  "title": "Full-Stack Platforms",
+  "description": "Product workflows, data models, integrations and cross-platform applications.",
+  "order": 3,
+  "icon": "layers",
+  "seo": {
+    "title": "Full-Stack Platforms",
+    "description": "Product workflows, data models, integrations and cross-platform applications."
+  }
+}

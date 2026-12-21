@@ -1,0 +1,23 @@
+---
+import BlogLayout from '../../components/BlogLayout.astro';
+import {loadPosts} from '../../data/blog.mjs';
+import {loadContent,siteBasePath} from '../../data/content.mjs';
+export function getStaticPaths(){return loadPosts().map(post=>({params:{slug:post.slug},props:{post}}));}
+const {post}=Astro.props,prefix=siteBasePath();
+const cover=loadContent().media[post.cover];
+const paragraphs=post.body.split(/\r?\n\s*\r?\n/).map(x=>x.trim()).filter(Boolean);
+const date=new Intl.DateTimeFormat('en',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(post.publishedAt));
+---
+<BlogLayout title={post.title} description={post.excerpt} pathname={'/blog/'+post.slug+'/'} type="article" publishedAt={post.publishedAt} image={cover?.src}>
+<main id="content" class="blog-wrap">
+<article class="blog-article">
+<a class="text-link" href={prefix+'/blog/'}>← All writing</a>
+<div class="blog-article-meta" style="margin-top:24px"><time datetime={post.publishedAt}>{date}</time>{post.source==='linkedin'&&<span>Originally on LinkedIn</span>}</div>
+<h1>{post.title}</h1>
+<p class="blog-description">{post.excerpt}</p>
+{cover&&<figure class="blog-cover"><img src={prefix+cover.src} srcset={cover.srcset.split(', ').map(v=>prefix+v).join(', ')} sizes="(max-width: 768px) 100vw, 850px" alt={post.coverAlt||""} width={cover.width} height={cover.height} decoding="async"/></figure>}
+<div class="blog-prose">{paragraphs.map(paragraph=><p>{paragraph}</p>)}</div>
+<div class="blog-article-footer"><a href={prefix+'/blog/'}>← More writing</a>{post.linkedinUrl&&<a href={post.linkedinUrl} rel="noopener noreferrer" target="_blank">Original LinkedIn post ↗</a>}</div>
+</article>
+</main>
+</BlogLayout>

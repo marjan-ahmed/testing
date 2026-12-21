@@ -1,0 +1,33 @@
+{
+  "slug": "example-product",
+  "title": "Example product",
+  "domain": "products",
+  "order": 10,
+  "status": "Replace me",
+  "description": "This is a sample project so the site has something to show. Replace it in Pages CMS under Projects, or edit src/content/projects/example-product.json.",
+  "proofLine": "One sentence of proof: a test count, a user number or a benchmark, and where it comes from.",
+  "stack": ["TypeScript", "Astro"],
+  "source": "https://github.com/{{github}}",
+  "live": "",
+  "liveLabel": "",
+  "limitations": [
+    "Say what this project doesn't do yet. Honest limits make the rest of the card believable."
+  ],
+  "evidence": [
+    {
+      "label": "Source code",
+      "url": "https://github.com/{{github}}"
+    }
+  ],
+  "metrics": [],
+  "featured": true,
+  "highlight": false,
+  "draft": false,
+  "cover": "",
+  "coverAlt": "",
+  "blocks": [],
+  "seo": {
+    "title": "Example product",
+    "description": "A sample project in a new Proofolio portfolio."
+  }
+}

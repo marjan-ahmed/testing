@@ -1,0 +1,31 @@
+name: Verify blog integration
+on:
+  push:
+    branches: [feature/linkedin-blog]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read site URL from proofolio.config.json
+        run: echo "SITE_URL=$(node -p "require('./proofolio.config.json').siteUrl")" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - name: Check setup the way a new user would see it
+        run: node scripts/doctor.mjs --offline
+      - name: Initialise a fresh copy as a new user and build it
+        run: npm run test:init
+      - name: Verify standalone MCP package and TypeScript types
+        run: cd mcp && npm ci --no-audit --no-fund && npm test && npx tsc --noEmit
+      - run: npm run build
+      - run: node scripts/test-pages-build.mjs
+      - run: node scripts/test-viewport.mjs
+      - name: Build the live demo
+        run: node scripts/build-demo.mjs

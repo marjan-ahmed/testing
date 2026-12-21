@@ -1,0 +1,50 @@
+{
+  "brand": "{{brand}}",
+  "name": "{{name}}",
+  "role": "{{role}}",
+  "headline": "I build software, and I show the proof.",
+  "current": "Replace this line with what you're working on now.",
+  "about": "Write two or three sentences about the problems you like to work on and how you work. Edit this in Pages CMS under Identity & contact.",
+  "skills": [
+    {
+      "title": "Languages",
+      "items": "TypeScript · Python"
+    },
+    {
+      "title": "Tools",
+      "items": "Replace these in Pages CMS"
+    }
+  ],
+  "writingIntro": "Notes on what I build and what I learn.",
+  "principles": [
+    {
+      "title": "Evidence over claims",
+      "text": "Every project links to its source, and every number says where it comes from."
+    },
+    {
+      "title": "Say what it can't do",
+      "text": "Each project lists its limits, so readers know what was actually tested."
+    },
+    {
+      "title": "Small, shipped, explained",
+      "text": "Prefer the smallest thing that works, and write down why."
+    }
+  ],
+  "contactHeading": "Let's talk.",
+  "contactText": "The quickest way to reach me is through the links below.",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/{{github}}"
+    }
+  ],
+  "seo": {
+    "title": "{{name}} · {{role}}",
+    "description": "Projects, source code and write-ups by {{name}}, with evidence for every claim."
+  },
+  "city": "{{city}}",
+  "timeZone": "{{timeZone}}",
+  "oneLine": "Replace this with one sentence on what you build and with which tools.",
+  "brandColor": "#C5591A",
+  "repoCta": false
+}

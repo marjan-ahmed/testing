@@ -1,0 +1,20 @@
+---
+import '@fontsource-variable/newsreader/opsz.css';
+import '@fontsource-variable/newsreader/wght-italic.css';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/jetbrains-mono';
+import {loadContent} from '../data/content.mjs';
+import {renderParts} from '../data/render.mjs';
+export function getStaticPaths(){return [{params:{path:undefined}}];}
+const {head,body,brand}=renderParts(loadContent());
+---
+<!doctype html>
+<html lang="en" style={'--brand:'+brand}>
+<head>
+  <Fragment set:html={head}/>
+  <script>
+    import '../data/stage.js';
+  </script>
+</head>
+<body><Fragment set:html={body}/></body>
+</html>

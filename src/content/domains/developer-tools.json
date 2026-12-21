@@ -1,0 +1,11 @@
+{
+  "slug": "developer-tools",
+  "title": "Developer Tools",
+  "description": "Tools engineers can install or use to scaffold agents and explore repositories.",
+  "order": 4,
+  "icon": "terminal",
+  "seo": {
+    "title": "Developer Tools",
+    "description": "Tools that help engineers discover, scaffold and ship software."
+  }
+}

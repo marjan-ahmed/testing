@@ -1,0 +1,27 @@
+name: Bug report
+description: Something on the site, the build or the MCP server is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: URL, command or file involved.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser / OS / Node version
+      placeholder: Firefox 130 on Android 15, or Node 22.12
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs

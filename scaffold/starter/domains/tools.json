@@ -1,0 +1,11 @@
+{
+  "slug": "tools",
+  "title": "Tools",
+  "description": "Libraries, CLIs and helpers for other developers.",
+  "order": 2,
+  "icon": "terminal",
+  "seo": {
+    "title": "Tools",
+    "description": "Developer tools with source code and evidence."
+  }
+}

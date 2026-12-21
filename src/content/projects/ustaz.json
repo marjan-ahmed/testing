@@ -1,0 +1,52 @@
+{
+  "slug": "ustaz",
+  "title": "USTAZ",
+  "domain": "full-stack",
+  "order": 35,
+  "status": "Pre-launch product",
+  "summary": "A home-services marketplace for Pakistan, pre-launch. Next.js web, Expo mobile and a Supabase/PostGIS backend for provider discovery and proximity matching.",
+  "stack": [
+    "Next.js",
+    "React Native",
+    "Expo",
+    "Supabase",
+    "PostGIS",
+    "TypeScript"
+  ],
+  "source": "https://github.com/marjan-ahmed/ustaz",
+  "live": "https://ustaz-bice.vercel.app",
+  "liveLabel": "View landing page",
+  "limitations": [
+    "Pre-launch: the public site is a landing page, not an active service marketplace.",
+    "Planned: quote-before-work, Job Passport, provider onboarding and dispute-aware protection."
+  ],
+  "evidence": [
+    {
+      "label": "Engineering guide",
+      "url": "https://github.com/marjan-ahmed/ustaz/blob/master/CLAUDE.md"
+    },
+    {
+      "label": "Migrations",
+      "url": "https://github.com/marjan-ahmed/ustaz/tree/master/supabase/migrations"
+    },
+    {
+      "label": "Repository README",
+      "url": "https://github.com/marjan-ahmed/ustaz"
+    }
+  ],
+  "metrics": [],
+  "featured": true,
+  "draft": false,
+  "cover": "/uploads/ustaz-landing.png",
+  "blocks": [],
+  "seo": {
+    "title": "USTAZ",
+    "description": "Pre-launch home-services marketplace for Pakistan, built with Next.js, Expo, Supabase and PostGIS."
+  },
+  "coverAlt": "USTAZ landing page: \"Find trusted professionals near you\" with waitlist buttons and a Google Play coming-soon card.",
+  "morph": "pin-arch",
+  "icon": "pin",
+  "color": "#B94E17",
+  "proofLine": "Web, mobile and marketing monorepo with PostGIS-backed provider matching and database migrations.",
+  "description": "A Karachi-first home-services marketplace connecting households with local professionals. The codebase includes web, mobile and marketing applications, with a shared Supabase backend and geographic matching. The landing page is live; provider onboarding is next."
+}

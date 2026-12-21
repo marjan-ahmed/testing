@@ -1,0 +1,156 @@
+# One-page portfolio, content only. No executable SVG or scripts.
+media:
+  input: media/uploads
+  output: /uploads
+  extensions: [jpg, jpeg, png, webp, avif]
+  rename: safe
+  maxsize: 5MB
+content:
+
+- name: posts
+  label: Blog articles
+  type: collection
+  path: src/content/posts
+  format: json
+  filename: '{fields.slug}.json'
+  view:
+    primary: title
+    fields: [title, publishedAt, draft, source]
+  fields:
+  - { name: title, label: Article title, type: string, required: true }
+  - { name: slug, label: URL slug (do not change after publishing), type: string, required: true }
+  - { name: publishedAt, label: Published date (ISO 8601), type: string, required: true }
+  - { name: draft, label: Draft (hidden), type: boolean, default: true }
+  - { name: excerpt, label: Short summary, type: text, required: true }
+  - { name: body, label: Article body (plain text; blank lines make paragraphs), type: text, required: true }
+  - { name: tags, label: Topics, type: string, list: true }
+  - { name: cover, label: Blog cover / LinkedIn graphic, type: image }
+  - { name: coverAlt, label: Graphic description (required with cover), type: string }
+  - { name: linkedinCaption, label: LinkedIn-specific caption (optional), type: text }
+  - { name: source, label: Source (manual or linkedin), type: string, default: manual }
+  - { name: publishToLinkedIn, label: Publish to LinkedIn (one time; opt-in), type: boolean, default: false }
+  - { name: linkedinUrn, label: LinkedIn post ID (synced posts), type: string }
+  - { name: linkedinUrl, label: Original LinkedIn post URL, type: string }
+- name: projects
+  label: Projects
+  type: collection
+  path: src/content/projects
+  format: json
+  filename: '{fields.slug}.json'
+  view:
+    primary: title
+    fields: [title, domain, order, featured, draft]
+  fields:
+  - { name: title, label: Project name, type: string, required: true }
+  - { name: slug, label: Stable anchor slug, type: string, required: true }
+  - name: domain
+    label: Primary domain
+    type: reference
+    required: true
+    options:
+      collection: domains
+      value: '{fields.slug}'
+      label: '{fields.title}'
+  - { name: order, label: Project order, type: number, required: true, default: 100 }
+  - { name: draft, label: Draft (hidden), type: boolean, default: true }
+  - { name: featured, label: Show in selected work, type: boolean, default: false }
+  - { name: highlight, label: Show this project's metrics in the results band (one project only), type: boolean, default: false }
+  - { name: description, label: Project description (README-backed), type: text, required: true }
+  - { name: proofLine, label: One-line evidence (no invented metrics), type: text }
+  - { name: status, label: Project maturity / status, type: string }
+  - { name: stack, label: Technology names (recognised logos), type: string, list: true }
+  - { name: source, label: GitHub source, type: string, required: true }
+  - { name: live, label: Live URL (optional), type: string }
+  - { name: liveLabel, label: Live link label (only verified public destinations), type: string }
+  - name: metrics
+    label: Documented metrics (include evidence context)
+    type: object
+    list: true
+    fields:
+    - { name: value, label: Value, type: string, required: true }
+    - { name: label, label: Label, type: string, required: true }
+    - { name: note, label: Scope / evidence context, type: string, required: true }
+  - name: evidence
+    label: Evidence links (shown on the card)
+    type: object
+    list: true
+    fields:
+    - { name: label, label: Link label, type: string, required: true }
+    - { name: url, label: Source URL, type: string, required: true }
+  - { name: limitations, label: Scope and limits (shown on the card; keep each to one sentence), type: text, list: true }
+  - { name: caseStudy, label: Case study article slug (optional; must be a published blog post), type: string }
+  - { name: cover, label: Cover screenshot, type: image }
+  - { name: coverAlt, label: Cover alt text, type: string }
+  - name: seo
+    label: Project structured-data metadata
+    type: object
+    fields:
+    - { name: title, label: SEO title, type: string, required: true }
+    - { name: description, label: SEO description, type: text, required: true }
+    - { name: image, label: Preview image, type: image }
+- name: domains
+  label: Domains
+  type: collection
+  path: src/content/domains
+  format: json
+  filename: '{fields.slug}.json'
+  view:
+    primary: title
+    fields: [title, order]
+  fields:
+  - { name: title, label: Domain name, type: string, required: true }
+  - { name: slug, label: Stable slug, type: string, required: true }
+  - { name: order, label: Order, type: number, required: true, default: 100 }
+  - { name: description, label: Description, type: text }
+- name: site
+  label: Identity & contact
+  type: file
+  path: src/data/site.json
+  format: json
+  operations:
+    delete: false
+  fields:
+  - { name: brand, label: Brand, type: string, required: true }
+  - { name: name, label: Display name, type: string, required: true }
+  - { name: role, label: Role, type: string, required: true }
+  - { name: city, label: City, type: string, required: true }
+  - { name: timeZone, label: Time zone for dates (IANA name, e.g. Asia/Karachi or Europe/London), type: string }
+  - { name: headline, label: Portfolio headline, type: string, required: true }
+  - { name: oneLine, label: Identity description, type: text, required: true }
+  - { name: mainSiteUrl, label: Personal portfolio URL, type: string, required: true }
+  - { name: brandColor, label: Brand colour, type: string, required: true, default: '#C5591A' }
+  - { name: current, label: Current work, type: text }
+  - { name: about, label: About paragraph, type: text }
+  - { name: repoCta, label: 'Show a "Star on GitHub" prompt in the footer', type: boolean, default: false }
+  - name: skills
+    label: Skills (shown in About)
+    type: object
+    list: true
+    fields:
+    - { name: title, label: Group, type: string, required: true }
+    - { name: items, label: "Items (separate with ·)", type: string, required: true }
+  - { name: writingIntro, label: One line under Recent writing, type: string }
+  - name: principles
+    label: Engineering principles
+    type: object
+    list: true
+    fields:
+    - { name: title, label: Principle, type: string, required: true }
+    - { name: text, label: Explanation, type: text, required: true }
+  - { name: contactHeading, label: Contact section heading, type: string }
+  - { name: contactText, label: Contact section text, type: text }
+  - name: links
+    label: Contact and main site links
+    type: object
+    list: true
+    fields:
+    - { name: label, label: Label, type: string, required: true }
+    - { name: url, label: URL, type: string, required: true }
+  - name: seo
+    label: Page SEO
+    type: object
+    fields:
+    - { name: title, label: Title, type: string, required: true }
+    - { name: description, label: Description, type: text, required: true }
+    - { name: image, label: Social preview image, type: image }
+    - { name: noindex, label: Hide from search engines, type: boolean, default: false }

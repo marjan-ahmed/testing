@@ -1,0 +1,23 @@
+---
+import BlogLayout from '../../components/BlogLayout.astro';
+import {loadPosts} from '../../data/blog.mjs';
+import {loadContent,siteBasePath} from '../../data/content.mjs';
+const posts=loadPosts(),prefix=siteBasePath(),media=loadContent().media;
+const date=iso=>new Intl.DateTimeFormat('en',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(iso));
+---
+<BlogLayout title="Writing" description="Engineering notes on AI agents, developer tools, infrastructure and products.">
+<main id="content" class="blog-wrap">
+<section class="blog-intro">
+<p class="blog-kicker">Journal / Engineering notes</p>
+<h1>Writing & ideas.</h1>
+<p>Notes on building AI agents, infrastructure and useful products. Original articles and public LinkedIn updates live here.</p>
+</section>
+{posts.length?<ol class="blog-list">{posts.map(post=><li><article class="blog-card">
+{media[post.cover]&&<a href={prefix+'/blog/'+post.slug+'/'} class="blog-card-image"><img src={prefix+media[post.cover].src} srcset={media[post.cover].srcset.split(', ').map(v=>prefix+v).join(', ')} sizes="(max-width: 768px) 100vw, 850px" alt={post.coverAlt||""} loading="lazy" decoding="async" width={media[post.cover].width} height={media[post.cover].height}/></a>}
+<div class="blog-card-meta"><time datetime={post.publishedAt}>{date(post.publishedAt)}</time>{post.source==='linkedin'&&<span>From LinkedIn</span>}</div>
+<h2><a href={prefix+'/blog/'+post.slug+'/'}>{post.title}</a></h2>
+<p>{post.excerpt}</p>
+<a class="text-link" href={prefix+'/blog/'+post.slug+'/'}>Read article ↗</a>
+</article></li>)}</ol>:<p class="blog-empty">No articles published yet. New posts will appear here after publishing through Pages CMS or connecting authorized LinkedIn synchronization.</p>}
+</main>
+</BlogLayout>

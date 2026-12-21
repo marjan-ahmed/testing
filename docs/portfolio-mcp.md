@@ -1,0 +1,3 @@
+# AI-assisted publishing through the Portfolio MCP
+
+The repository includes an authenticated remote Streamable HTTP portfolio MCP server (standard OAuth discovery + private bearer-token fallback, Vercel-ready, with local stdio also supported) and two reusable skills for writing and visual graphics. Agents can draft articles, stage branded images, preview results and open a human-approval pull request. **No AI-generated article is posted to the public portfolio or LinkedIn without a PR merge.** See [MCP setup](../mcp/README.md). Existing Pages CMS editing still works; an optional cover image, alt text, and LinkedIn-specific caption are now supported. Public GitHub staging branches/PRs are visible to others.

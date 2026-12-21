@@ -1,0 +1,35 @@
+name: Sync authorized LinkedIn posts
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: linkedin-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Import only public authored posts
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+          LINKEDIN_API_VERSION: ${{ vars.LINKEDIN_API_VERSION }}
+        run: node scripts/sync-linkedin.mjs
+      - name: Commit new blog articles
+        run: |
+          if [ -n "$(git status --porcelain -- src/content/posts)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/content/posts
+            git commit -m "Import public LinkedIn posts into blog"
+            git push origin HEAD:main
+          else
+            echo "No new posts."
+          fi

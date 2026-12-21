@@ -1,0 +1,11 @@
+{
+  "title": "Hello from my new portfolio",
+  "slug": "hello-proofolio",
+  "publishedAt": "{{today}}",
+  "draft": false,
+  "excerpt": "A first post so the blog isn't empty. Replace or delete it.",
+  "body": "This site is built with Proofolio: an Astro portfolio where every project links to its evidence.\n\nEdit or delete this post in Pages CMS under Blog articles, or in src/content/posts/hello-proofolio.json.",
+  "tags": ["Meta"],
+  "source": "manual",
+  "publishToLinkedIn": false
+}
